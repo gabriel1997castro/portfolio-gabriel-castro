@@ -16,7 +16,7 @@ import {
 
 const title = "Política de Privacidade — MemoVerse";
 const description =
-  "Como o aplicativo MemoVerse trata os seus dados: ele não coleta nada. Versões em português e inglês.";
+  "Como o aplicativo MemoVerse trata os seus dados: sem conta, sem anúncios, sem rastreamento; só o registro das compras sai do aparelho. Versões em português e inglês.";
 
 export const metadata: Metadata = {
   title,
@@ -39,7 +39,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="pt-BR">
         <H1>Política de Privacidade do MemoVerse</H1>
 
-        <P>Última atualização: 27 de novembro de 2026.</P>
+        <P>Última atualização: 29 de novembro de 2026.</P>
 
         <P className="text-lg">
           O <B>MemoVerse</B> é um app para memorizar versículos da Bíblia,
@@ -48,11 +48,13 @@ export default function MemoVersePrivacyPage() {
         </P>
 
         <Section id="o-que-coleta">
-          <H2>O que o app coleta: nada</H2>
+          <H2>O que o app coleta</H2>
           <P>
-            O MemoVerse não tem conta, não tem servidor, não usa anúncios, não
-            usa análise de uso (analytics) nem relatórios de falha de
-            terceiros, e não rastreia você.
+            O MemoVerse não tem conta, não usa anúncios, não usa análise de uso
+            (analytics) nem relatórios de falha de terceiros, e não rastreia
+            você. Seus versículos e seu progresso não saem do aparelho sem você
+            pedir. A única exceção é o <B>registro das compras</B>, explicado
+            em <InLink href="#compra">Compra</InLink>.
           </P>
         </Section>
 
@@ -135,10 +137,21 @@ export default function MemoVersePrivacyPage() {
         <Section id="compra">
           <H2>Compra</H2>
           <P>
-            &quot;Liberar tudo&quot; é uma compra única feita pela App Store. A
-            Apple processa o pagamento; o app só recebe a confirmação de que a
-            compra existe. Veja a política de privacidade da Apple para os
-            dados da compra.
+            &quot;Liberar tudo&quot; é uma compra única, e o teste de três dias
+            é uma compra de valor zero, as duas feitas pela App Store. A Apple
+            processa o pagamento; eu não vejo seus dados de pagamento.
+          </P>
+          <P>
+            Para confirmar as compras, o app usa o <B>RevenueCat</B>
+            (RevenueCat, Inc.). Ele recebe o registro das compras (qual
+            produto, quando, o país da loja e o preço) junto com um{" "}
+            <B>identificador aleatório criado no aparelho</B> e dados técnicos
+            que qualquer conexão envia (modelo, versão do sistema e do app,
+            endereço IP). Ele não recebe seu nome, e-mail nem sua conta Apple,
+            nem seus versículos. Uso esses dados para liberar o app no seu
+            aparelho e para saber quantas pessoas começam o teste e compram.
+            Veja as políticas de privacidade do RevenueCat
+            (revenuecat.com/privacy) e da Apple.
           </P>
         </Section>
 
@@ -154,7 +167,10 @@ export default function MemoVersePrivacyPage() {
 
         <Section id="criancas">
           <H2>Crianças</H2>
-          <P>O app não coleta dados de ninguém, inclusive de crianças.</P>
+          <P>
+            O app não pede nem coleta dados pessoais de ninguém, inclusive de
+            crianças. O registro de compras acima não identifica a pessoa.
+          </P>
         </Section>
 
         <Section id="mudancas">
@@ -174,7 +190,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="en">
         <LangTitle>MemoVerse Privacy Policy (English)</LangTitle>
 
-        <P>Last updated: November 27, 2026.</P>
+        <P>Last updated: November 29, 2026.</P>
 
         <P className="text-lg">
           <B>MemoVerse</B> is an app for memorizing Bible verses, made by
@@ -182,10 +198,13 @@ export default function MemoVersePrivacyPage() {
         </P>
 
         <Section id="what-it-collects">
-          <H2>What the app collects: nothing</H2>
+          <H2>What the app collects</H2>
           <P>
-            MemoVerse has no account, no server, no ads, no analytics and no
-            third-party crash reporting, and it does not track you.
+            MemoVerse has no account, no ads, no analytics and no third-party
+            crash reporting, and it does not track you. Your verses and
+            progress don&apos;t leave the device unless you ask. The one
+            exception is the <B>purchase record</B>, explained under{" "}
+            <InLink href="#purchase">Purchase</InLink>.
           </P>
         </Section>
 
@@ -267,10 +286,21 @@ export default function MemoVersePrivacyPage() {
         <Section id="purchase">
           <H2>Purchase</H2>
           <P>
-            &quot;Unlock everything&quot; is a one-time purchase made through
-            the App Store. Apple processes the payment; the app only receives
-            confirmation that the purchase exists. See Apple&apos;s privacy
-            policy for purchase data.
+            &quot;Unlock everything&quot; is a one-time purchase, and the
+            three-day trial is a free purchase, both made through the App
+            Store. Apple processes the payment; I never see your payment
+            details.
+          </P>
+          <P>
+            To confirm purchases, the app uses <B>RevenueCat</B> (RevenueCat,
+            Inc.). It receives the purchase record (which product, when, the
+            store country and the price) with a{" "}
+            <B>random identifier created on the device</B> and the technical
+            data any connection sends (model, system and app version, IP
+            address). It does not receive your name, e-mail, Apple Account or
+            your verses. I use this to unlock the app on your device and to
+            know how many people start the trial and buy. See the privacy
+            policies of RevenueCat (revenuecat.com/privacy) and Apple.
           </P>
         </Section>
 
@@ -286,7 +316,11 @@ export default function MemoVersePrivacyPage() {
 
         <Section id="children">
           <H2>Children</H2>
-          <P>The app collects no data from anyone, including children.</P>
+          <P>
+            The app asks for and collects no personal data from anyone,
+            including children. The purchase record above does not identify
+            the person.
+          </P>
         </Section>
 
         <Section id="changes">
