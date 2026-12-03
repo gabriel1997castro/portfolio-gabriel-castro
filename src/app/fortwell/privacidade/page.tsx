@@ -1,11 +1,13 @@
 import { Metadata } from "next";
 import {
   B,
+  FORTWELL_EMAIL,
   FooterCard,
   H1,
   H2,
   InLink,
   LangTitle,
+  MailLink,
   Page,
   P,
   Section,
@@ -31,9 +33,9 @@ export const metadata: Metadata = {
   alternates: { canonical: siteUrl("/fortwell/privacidade") },
 };
 
-/* Contact goes through the site's contact page: Fortwell has no e-mail of its own yet. */
+/* Fortwell's own support address (same one as /fortwell/suporte). */
 function ContactLink() {
-  return <InLink href="/contact">gabrielgcastro.com/contact</InLink>;
+  return <MailLink email={FORTWELL_EMAIL} />;
 }
 
 export default function FortwellPrivacyPage() {
