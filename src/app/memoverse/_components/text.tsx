@@ -99,10 +99,12 @@ export function B({ children }: { children: React.ReactNode }) {
 const linkClass =
   "text-foreground underline underline-offset-4 hover:text-primary transition-colors";
 
-export function MailLink() {
+export const FORTWELL_EMAIL = "fortwell.support@gmail.com";
+
+export function MailLink({ email = MEMOVERSE_EMAIL }: { email?: string }) {
   return (
-    <Link href={`mailto:${MEMOVERSE_EMAIL}`} className={cn(linkClass, "font-semibold")}>
-      {MEMOVERSE_EMAIL}
+    <Link href={`mailto:${email}`} className={cn(linkClass, "font-semibold")}>
+      {email}
     </Link>
   );
 }
