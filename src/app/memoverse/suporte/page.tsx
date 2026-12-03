@@ -10,7 +10,6 @@ import {
   Page,
   P,
   Section,
-  UL,
   siteUrl,
 } from "../_components/text";
 
@@ -77,20 +76,11 @@ export default function MemoVerseSupportPage() {
           <H2>Troquei de celular / quero um backup</H2>
           <P>
             Seu progresso fica no iPhone, sem conta. Em{" "}
-            <B>Ajustes → Seus dados</B> há dois caminhos:
+            <B>Ajustes → Seus dados</B>, toque em <B>Fazer backup agora</B>:
+            o app gera um arquivo que você guarda numa pasta (por exemplo, no
+            iCloud Drive) ou envia para um app. No celular novo, use{" "}
+            <B>Restaurar de um arquivo</B>.
           </P>
-          <UL>
-            <li>
-              <B>Backup automático no iCloud:</B> guarda uma cópia na sua
-              própria conta do iCloud. No celular novo, use{" "}
-              <B>Restaurar do iCloud</B>.
-            </li>
-            <li>
-              <B>Fazer backup agora:</B> gera um arquivo que você guarda numa
-              pasta ou envia para um app. No celular novo, use{" "}
-              <B>Restaurar de um arquivo</B>.
-            </li>
-          </UL>
         </Section>
 
         <Section id="erro-no-texto">
@@ -106,7 +96,9 @@ export default function MemoVerseSupportPage() {
         <Section id="privacidade">
           <H2>Privacidade</H2>
           <P>
-            O MemoVerse não coleta nenhum dado. Os detalhes estão na{" "}
+            O MemoVerse não tem conta, anúncios nem rastreamento, e seus
+            versículos ficam no iPhone. Só o registro da compra passa pelo
+            RevenueCat, sem o seu nome. Os detalhes estão na{" "}
             <InLink href="/memoverse/privacidade">
               política de privacidade
             </InLink>
@@ -157,18 +149,10 @@ export default function MemoVerseSupportPage() {
           <H2>I changed phones / I want a backup</H2>
           <P>
             Your progress lives on your iPhone, with no account. In{" "}
-            <B>Settings → Your data</B> there are two ways:
+            <B>Settings → Your data</B>, tap <B>Back up now</B>: the app
+            creates a file you save to a folder (iCloud Drive, for example) or
+            send to an app. On the new phone, use <B>Restore from a file</B>.
           </P>
-          <UL>
-            <li>
-              <B>Automatic iCloud backup:</B> keeps a copy in your own iCloud
-              account. On the new phone, use <B>Restore from iCloud</B>.
-            </li>
-            <li>
-              <B>Back up now:</B> creates a file you save to a folder or send
-              to an app. On the new phone, use <B>Restore from a file</B>.
-            </li>
-          </UL>
         </Section>
 
         <Section id="report-error">
@@ -184,7 +168,9 @@ export default function MemoVerseSupportPage() {
         <Section id="privacy">
           <H2>Privacy</H2>
           <P>
-            MemoVerse collects no data. The details are in the{" "}
+            MemoVerse has no account, no ads and no tracking, and your verses
+            stay on your iPhone. Only the purchase record goes through
+            RevenueCat, with no name attached. The details are in the{" "}
             <InLink href="/memoverse/privacidade">privacy policy</InLink>.
           </P>
         </Section>
