@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 /* Typography primitives — the project has no @tailwindcss/typography plugin,
    so `prose` classes are inert here and styles are applied explicitly.
-   Kept in sync with /mindrack/privacidade so both pages read as one set. */
+   The privacy policy now lives at https://mindrack.app/privacidade/. */
 
 function Section({
   id,
@@ -95,7 +95,7 @@ function MailLink() {
 function PrivacyLink({ children }: { children: React.ReactNode }) {
   return (
     <Link
-      href="/mindrack/privacidade"
+      href="https://mindrack.app/privacidade/"
       className="text-foreground underline underline-offset-4 hover:text-primary transition-colors"
     >
       {children}

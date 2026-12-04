@@ -11,6 +11,16 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        // A política do MindRack mudou para o site do app.
+        source: "/mindrack/privacidade",
+        destination: "https://mindrack.app/privacidade/",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
