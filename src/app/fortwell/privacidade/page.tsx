@@ -41,7 +41,7 @@ function ContactLink() {
 export default function FortwellPrivacyPage() {
   return (
     <Page>
-      {/* English version: the app's interface is in American English. */}
+      {/* English version. The app is in English, Portuguese, Spanish, German and French. */}
       <article lang="en">
         <H1>Fortwell Privacy Policy</H1>
 

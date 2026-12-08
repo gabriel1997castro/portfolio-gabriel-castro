@@ -40,7 +40,7 @@ function Mail() {
 export default function FortwellSupportPage() {
   return (
     <Page>
-      {/* English version: the app's interface is in American English. */}
+      {/* English version. The app is in English, Portuguese, Spanish, German and French. */}
       <article lang="en">
         <H1>Fortwell Support</H1>
 
@@ -123,6 +123,15 @@ export default function FortwellSupportPage() {
           </P>
         </Section>
 
+        <Section id="language">
+          <H2>Language</H2>
+          <P>
+            Fortwell is in English, Portuguese, Spanish, German and French. It
+            follows your iPhone&apos;s language; to pick another one, go to{" "}
+            <B>Settings → Language</B>.
+          </P>
+        </Section>
+
         <Section id="medical">
           <H2>Doses and medical questions</H2>
           <P>
@@ -159,7 +168,7 @@ export default function FortwellSupportPage() {
 
         <P className="text-lg">
           Esta é a página de ajuda do <B>Fortwell</B>, um registro pessoal para
-          quem usa um remédio GLP-1. O app é em inglês. Dúvidas, erros e
+          quem usa um remédio GLP-1. Dúvidas, erros e
           sugestões: escreva para <Mail />. Normalmente respondo em alguns
           dias.
         </P>
@@ -181,7 +190,7 @@ export default function FortwellSupportPage() {
         <Section id="cancelar">
           <H2>Como cancelar</H2>
           <P>
-            No app, em <B>Settings → Subscription → Manage or cancel in App
+            No app, em <B>Ajustes → Assinatura → Gerenciar ou cancelar na App
             Store</B>, ou nos <B>Ajustes do iPhone → seu nome → Assinaturas</B>.
             Para não ser cobrado, cancele pelo menos 24 horas antes do fim do
             teste ou do período atual. <B>Reembolsos são decididos pela Apple</B>{" "}
@@ -192,7 +201,7 @@ export default function FortwellSupportPage() {
         <Section id="restaurar-assinatura">
           <H2>Como restaurar a assinatura</H2>
           <P>
-            Em <B>Settings → Restore purchases</B> (também na tela de
+            Em <B>Ajustes → Restaurar compras</B> (também na tela de
             assinatura). A assinatura pertence à sua conta da App Store:
             reinstalar o app ou trocar de iPhone não faz você perdê-la, basta
             usar a mesma conta Apple.
@@ -202,15 +211,15 @@ export default function FortwellSupportPage() {
         <Section id="trocar-de-celular">
           <H2>Troquei de celular / quero um backup</H2>
           <P>
-            Seu registro fica no iPhone. Em <B>Settings → Backup</B>:
+            Seu registro fica no iPhone. Em <B>Ajustes → Backup</B>:
           </P>
           <UL>
             <li>
-              <B>Save a backup file</B> gera um arquivo que você guarda no app
+              <B>Salvar um arquivo de backup</B> gera um arquivo que você guarda no app
               Arquivos (por exemplo, no seu iCloud Drive).
             </li>
             <li>
-              No celular novo, <B>Restore from a backup file</B> troca o
+              No celular novo, <B>Restaurar de um arquivo de backup</B> troca o
               registro daquele celular pelo do arquivo.
             </li>
           </UL>
@@ -219,7 +228,7 @@ export default function FortwellSupportPage() {
         <Section id="exportar">
           <H2>Exportar o registro</H2>
           <P>
-            <B>Settings → Export my data</B> gera uma planilha (CSV) com todos
+            <B>Ajustes → Exportar meus dados</B> gera uma planilha (CSV) com todos
             os registros ou um relatório em PDF para mostrar a quem prescreve.
           </P>
         </Section>
@@ -227,11 +236,20 @@ export default function FortwellSupportPage() {
         <Section id="apple-saude">
           <H2>Apple Saúde</H2>
           <P>
-            Em <B>Settings → Apple Health</B> você escolhe se o Fortwell lê seu
+            Em <B>Ajustes → Apple Health</B> você escolhe se o Fortwell lê seu
             peso do app Saúde e se grava suas pesagens lá. Só funciona com
             peso. Se aparecerem pesagens que você não reconhece, veja quais
             apps gravam peso no app Saúde (Buscar → Medidas Corporais → Peso →
             Fontes de Dados e Acesso).
+          </P>
+        </Section>
+
+        <Section id="idioma">
+          <H2>Idioma</H2>
+          <P>
+            O Fortwell está em português, inglês, espanhol, alemão e francês.
+            Ele segue o idioma do iPhone; para escolher outro, vá em{" "}
+            <B>Ajustes → Idioma</B>.
           </P>
         </Section>
 
@@ -250,7 +268,7 @@ export default function FortwellSupportPage() {
           <H2>Reportar um problema</H2>
           <P>
             Escreva para <Mail /> dizendo qual iPhone, qual versão do iOS, a
-            versão do app (no fim de Settings) e o que aconteceu. Não precisa
+            versão do app (no fim de Ajustes) e o que aconteceu. Não precisa
             mandar dados de saúde que você não queira compartilhar.
           </P>
         </Section>
