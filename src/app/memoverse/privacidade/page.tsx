@@ -39,7 +39,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="pt-BR">
         <H1>Política de Privacidade do MemoVerse</H1>
 
-        <P>Última atualização: 29 de novembro de 2026.</P>
+        <P>Última atualização: 16 de dezembro de 2026.</P>
 
         <P className="text-lg">
           O <B>MemoVerse</B> é um app para memorizar versículos da Bíblia,
@@ -72,13 +72,6 @@ export default function MemoVersePrivacyPage() {
         <Section id="o-que-sai">
           <H2>O que sai do aparelho, e só quando você pede</H2>
           <UL>
-            <li>
-              <B>Backup automático no iCloud</B> (desligado até você ligar):
-              guarda uma cópia dos seus dados na <B>sua própria conta do
-              iCloud</B>, pela Apple. Nada passa por servidor nosso, e eu não
-              tenho acesso a essa cópia. Dá para desligar e apagar as cópias
-              no próprio app.
-            </li>
             <li>
               <B>Backup em arquivo:</B> ao fazer um backup, o app gera um
               arquivo e você escolhe onde guardar ou para qual app enviar. Ao
@@ -190,7 +183,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="en">
         <LangTitle>MemoVerse Privacy Policy (English)</LangTitle>
 
-        <P>Last updated: November 29, 2026.</P>
+        <P>Last updated: December 16, 2026.</P>
 
         <P className="text-lg">
           <B>MemoVerse</B> is an app for memorizing Bible verses, made by
@@ -222,13 +215,6 @@ export default function MemoVersePrivacyPage() {
         <Section id="what-leaves">
           <H2>What leaves the device, and only when you ask</H2>
           <UL>
-            <li>
-              <B>Automatic iCloud backup</B> (off until you turn it on): keeps
-              a copy of your data in <B>your own iCloud account</B>, through
-              Apple. Nothing goes through a server of mine, and I have no
-              access to that copy. You can turn it off and delete the copies
-              inside the app.
-            </li>
             <li>
               <B>File backup:</B> making a backup creates a file and you choose
               where to save it or which app to send it to. Restoring reads the
