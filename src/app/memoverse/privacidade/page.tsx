@@ -142,7 +142,7 @@ export default function MemoVersePrivacyPage() {
             processa o pagamento; eu não vejo seus dados de pagamento.
           </P>
           <P>
-            Para confirmar as compras, o app usa o <B>RevenueCat</B>
+            Para confirmar as compras, o app usa o <B>RevenueCat</B>{" "}
             (RevenueCat, Inc.). Ele recebe o registro das compras (qual
             produto, quando, o país da loja e o preço) junto com um{" "}
             <B>identificador aleatório criado no aparelho</B> e dados técnicos

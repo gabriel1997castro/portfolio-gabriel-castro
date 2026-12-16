@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
    The project has no @tailwindcss/typography plugin, so `prose` classes are
    inert here and styles are applied explicitly (same look as /mindrack). */
 
-export const MEMOVERSE_EMAIL = "memoverseapp@gmail.com";
+export const MEMOVERSE_EMAIL = "memoverse.support@gmail.com";
 
 export function siteUrl(path: string) {
   const base = (
