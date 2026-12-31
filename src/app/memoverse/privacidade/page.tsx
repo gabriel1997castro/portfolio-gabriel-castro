@@ -39,7 +39,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="pt-BR">
         <H1>Política de Privacidade do MemoVerse</H1>
 
-        <P>Última atualização: 16 de dezembro de 2026.</P>
+        <P>Última atualização: 31 de dezembro de 2026.</P>
 
         <P className="text-lg">
           O <B>MemoVerse</B> é um app para memorizar versículos da Bíblia,
@@ -53,8 +53,9 @@ export default function MemoVersePrivacyPage() {
             O MemoVerse não tem conta, não usa anúncios, não usa análise de uso
             (analytics) nem relatórios de falha de terceiros, e não rastreia
             você. Seus versículos e seu progresso não saem do aparelho sem você
-            pedir. A única exceção é o <B>registro das compras</B>, explicado
-            em <InLink href="#compra">Compra</InLink>.
+            pedir. A única exceção é o{" "}
+            <B>registro das compras e das que falham</B>, explicado em{" "}
+            <InLink href="#compra">Compra</InLink>.
           </P>
         </Section>
 
@@ -143,6 +144,15 @@ export default function MemoVersePrivacyPage() {
             endereço IP). Ele não recebe seu nome, e-mail nem sua conta Apple,
             nem seus versículos. Uso esses dados para liberar o app no seu
             aparelho e para saber quantas pessoas começam o teste e compram.
+          </P>
+          <P>
+            Quando o teste grátis, uma compra ou a restauração{" "}
+            <B>não vai até o fim</B>, inclusive se você cancelar, o app também
+            envia ao RevenueCat o último erro: qual botão, quando, a mensagem da
+            loja, se é um iPhone ou iPad e as versões do sistema e do app. Uso
+            isso só para descobrir e corrigir problemas de compra.
+          </P>
+          <P>
             Veja as políticas de privacidade do RevenueCat
             (revenuecat.com/privacy) e da Apple.
           </P>
@@ -183,7 +193,7 @@ export default function MemoVersePrivacyPage() {
       <article lang="en">
         <LangTitle>MemoVerse Privacy Policy (English)</LangTitle>
 
-        <P>Last updated: December 16, 2026.</P>
+        <P>Last updated: December 31, 2026.</P>
 
         <P className="text-lg">
           <B>MemoVerse</B> is an app for memorizing Bible verses, made by
@@ -196,7 +206,8 @@ export default function MemoVersePrivacyPage() {
             MemoVerse has no account, no ads, no analytics and no third-party
             crash reporting, and it does not track you. Your verses and
             progress don&apos;t leave the device unless you ask. The one
-            exception is the <B>purchase record</B>, explained under{" "}
+            exception is the <B>record of purchases and failed purchases</B>,
+            explained under{" "}
             <InLink href="#purchase">Purchase</InLink>.
           </P>
         </Section>
@@ -285,8 +296,18 @@ export default function MemoVersePrivacyPage() {
             data any connection sends (model, system and app version, IP
             address). It does not receive your name, e-mail, Apple Account or
             your verses. I use this to unlock the app on your device and to
-            know how many people start the trial and buy. See the privacy
-            policies of RevenueCat (revenuecat.com/privacy) and Apple.
+            know how many people start the trial and buy.
+          </P>
+          <P>
+            When the free trial, a purchase or a restore{" "}
+            <B>doesn&apos;t go through</B>, including when you cancel it, the
+            app also sends RevenueCat the last error: which button, when, the
+            store&apos;s message, whether it is an iPhone or iPad, and the
+            system and app versions. I use this only to find and fix purchase
+            problems.
+          </P>
+          <P>
+            See the privacy policies of RevenueCat (revenuecat.com/privacy) and Apple.
           </P>
         </Section>
 
